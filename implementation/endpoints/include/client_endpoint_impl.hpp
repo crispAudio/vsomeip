@@ -15,6 +15,7 @@
 #include <thread>
 
 #include <boost/array.hpp>
+#include <boost/asio/bind_executor.hpp>
 #include <boost/asio/strand.hpp>
 #include <boost/asio/ip/udp.hpp>
 #include <boost/utility.hpp>

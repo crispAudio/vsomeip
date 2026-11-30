@@ -7,6 +7,7 @@
 #define VSOMEIP_V3_APPLICATION_PLUGIN_HPP_
 
 #include <string>
+#include <cstdint>
 #include <memory>
 
 #include <vsomeip/export.hpp>
